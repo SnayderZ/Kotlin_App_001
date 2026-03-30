@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Kotlin_Xml_App_001</string>
+    <!--Main Activity -->
+    <string name="textViewTitle_text">Kotlin</string>
+    <string name="editTextFirstNumber_hint">Ingresar un numero</string>
+    <string name="editTextSecondNumber_hint">Ingrese otro numero</string>
+
+    <string name="textViewResult_text">Resultado</string>
+
+    <string name="bottonAdd_text">Sumar</string>
+
+
+</resources>
