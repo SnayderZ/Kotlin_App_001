@@ -30,18 +30,20 @@ class MainActivity : AppCompatActivity() {
 //        val textViewResult = findViewById<TextView>(R.id.textViewResult)
 //        val buttonAdd=findViewById<Button>(R.id.buttonAdd)
 
-          val editTextFirtsNumeber = binding.editTextFirstNumber;
-          val editTextSecondNumber = binding.editTextSecondNumber;
-          val textViewResult = binding.textViewResult;
-          val buttonAdd=binding.buttonAdd;
+//          val editTextFirtsNumeber = binding.editTextFirstNumber;
+//          val editTextSecondNumber = binding.editTextSecondNumber;
+//          val textViewResult = binding.textViewResult;
+//          val buttonAdd=binding.buttonAdd;
 
 
-        buttonAdd.setOnClickListener {
-            val firstNumber = editTextFirtsNumeber.text.toString().toInt();
-            val secondNumber = editTextSecondNumber.text.toString().toInt();
+        binding.buttonAdd.setOnClickListener {
+            val firstNumber=binding.editTextFirstNumber.text.toString().toInt();
+            val secondNumber=binding.editTextSecondNumber.text.toString().toInt();
 
-            val total = firstNumber+secondNumber;
-            textViewResult.setText(total);
+            val total =firstNumber+secondNumber;
+
+            binding.textViewResult.setText(total.toString());
+
         }
     }
 }

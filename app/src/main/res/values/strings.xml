@@ -9,5 +9,12 @@
 
     <string name="bottonAdd_text">Sumar</string>
 
+    <!--  Login Activity -->
+
+    <string name="editTextUser_hint">Ingrese el usuario</string>
+    <string name="editTextPassword_hint">Ingrese la contrasenia</string>
+    <string name="buttonOk_text">Aceptar</string>
+
+
 
 </resources>
